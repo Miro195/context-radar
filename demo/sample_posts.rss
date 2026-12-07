@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Example developer notes</title>
+    <link>https://example.org/</link>
+    <description>Fictional posts for the offline collection demo.</description>
+    <item>
+      <title>Offline reader adds tag search</title>
+      <dc:creator>Example Dev</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 10:30:00 GMT</pubDate>
+      <link>https://example.org/posts/tag-search</link>
+      <description>The sample reader can now filter saved cards by tag.</description>
+    </item>
+    <item>
+      <title>Preview build published</title>
+      <dc:creator>Example Dev</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <link>https://example.org/posts/preview-build</link>
+      <description>A preview of the reader is ready for testing.</description>
+    </item>
+    <item>
+      <title>Portable export format</title>
+      <dc:creator>Example Maintainer</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
+      <link>https://example.org/posts/export?utm_source=feed</link>
+      <description>Reading lists can be exported as JSON.</description>
+    </item>
+  </channel>
+</rss>

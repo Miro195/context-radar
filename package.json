@@ -8,8 +8,9 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node scripts/collect_candidates.mjs --self-test && node scripts/validate_bundle.mjs --self-test",
+    "test": "node scripts/collect_candidates.mjs --self-test && node scripts/validate_bundle.mjs --self-test && node scripts/curate_with_grok.mjs --self-test",
     "collect:demo": "node scripts/collect_candidates.mjs --dry-run --no-network",
+    "collect:rss-demo": "node scripts/collect_candidates.mjs --rss-file demo/sample_posts.rss --history demo/sample_history.json --as-of 2026-12-07T12:00:00Z --dry-run",
     "validate:demo": "node scripts/validate_bundle.mjs demo/sample_edition.json"
   }
 }
