@@ -2,6 +2,8 @@
 
 Context Radar curates AI news around a builder's active work. A profile sets a target of 70% work-related reading and 30% wildcards. In a seven-card edition, that means five cards tied to the current build and two outside it. Each card explains why it matters now and gives the reader a next step.
 
+![Context Radar live demo](docs/screenshot.png)
+
 ## Run locally
 
 Open `demo/index.html` in a browser. Use **Builder profile** to inspect the fictional work context. Search by text or tag, choose a filter, and use the thumbs or star on a card. Feedback stays in this browser under the edition and card IDs.
