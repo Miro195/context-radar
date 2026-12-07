@@ -1,0 +1,15 @@
+{
+  "name": "context-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/collect_candidates.mjs --self-test && node scripts/validate_bundle.mjs --self-test",
+    "collect:demo": "node scripts/collect_candidates.mjs --dry-run --no-network",
+    "validate:demo": "node scripts/validate_bundle.mjs demo/sample_edition.json"
+  }
+}

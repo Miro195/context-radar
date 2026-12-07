@@ -1,0 +1,32 @@
+{
+  "publicSources": [
+    {
+      "id": "codex-releases",
+      "name": "OpenAI Codex releases",
+      "kind": "atom",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "topicHint": "agent-workflow"
+    },
+    {
+      "id": "claude-code-releases",
+      "name": "Claude Code releases",
+      "kind": "atom",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "topicHint": "agent-workflow"
+    },
+    {
+      "id": "antigravity-cli-releases",
+      "name": "Antigravity CLI releases",
+      "kind": "atom",
+      "url": "https://github.com/google-antigravity/antigravity-cli/releases.atom",
+      "topicHint": "agent-workflow"
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "kind": "atom",
+      "url": "https://simonwillison.net/atom/everything/",
+      "topicHint": "discovery"
+    }
+  ]
+}

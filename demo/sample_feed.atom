@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample release feed</title><id>https://example.org/feed</id><updated>2026-12-01T08:00:00Z</updated>
+  <entry>
+    <title>Portable edition schema</title><id>https://example.org/releases/one</id>
+    <link rel="self" href="https://example.org/feed/one"/><link href="https://example.org/releases/one?utm_source=feed" rel="alternate"/>
+    <updated>2026-12-01T08:00:00Z</updated><summary>Review the schema &amp; rerun the tests.</summary>
+  </entry>
+  <entry>
+    <title>Portable edition schema, mirrored</title><id>https://example.org/mirror/one</id>
+    <link href="https://example.org/releases/one#notes"/><updated>2026-12-01T08:15:00Z</updated>
+  </entry>
+  <entry>
+    <title>Searchable offline cards</title><id>https://example.org/releases/two</id>
+    <link href="https://example.org/releases/two"/><updated>2026-12-01T07:00:00Z</updated>
+    <summary>Find a card by its topic or source.</summary>
+  </entry>
+</feed>

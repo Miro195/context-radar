@@ -1,0 +1,172 @@
+{
+  "profile": {
+    "schemaVersion": 1,
+    "updatedAt": "2026-12-01T09:00:00Z",
+    "mixRatio": {
+      "workPercent": 70,
+      "wildcardPercent": 30
+    },
+    "latestEditionId": "2026-12-01",
+    "lastFootprintSummary": "An independent builder is shipping an offline-first web tool. Two coding agents share the implementation, so the current work centers on reproducible CLI runs, portable data and checks that catch regressions before handoff.",
+    "topics": [
+      {
+        "id": "agent-workflow",
+        "label": "Agent workflows"
+      },
+      {
+        "id": "local-data",
+        "label": "Local data"
+      },
+      {
+        "id": "verification",
+        "label": "Verification"
+      },
+      {
+        "id": "discovery",
+        "label": "Outside the work queue"
+      }
+    ]
+  },
+  "edition": {
+    "schemaVersion": 1,
+    "id": "2026-12-01",
+    "publishedAt": "2026-12-01T09:00:00Z",
+    "windowDays": {
+      "hot": 7,
+      "warm": 21
+    },
+    "footprintSummary": "This sample edition pairs five readings for the current build with two experiments outside the backlog.",
+    "mixActual": {
+      "workCount": 5,
+      "wildcardCount": 2
+    },
+    "items": [
+      {
+        "id": "codex-cli",
+        "title": "Run the same task from a terminal",
+        "kind": "work",
+        "topicId": "agent-workflow",
+        "topicLabel": "Agent workflows",
+        "whatIsNew": "The Codex CLI repository documents a local entry point for coding tasks. Its release history gives a handoff a specific version to reference.",
+        "whyNow": "Two agents are checking the same patch. Recording the CLI version makes differences in their runs easier to trace.",
+        "verdict": "try",
+        "nextStep": "Pick a release, record its tag in the task notes and rerun one small change in a disposable checkout.",
+        "sourceUrl": "https://github.com/openai/codex",
+        "sourceName": "OpenAI Codex",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "cli",
+          "handoff"
+        ]
+      },
+      {
+        "id": "claude-releases",
+        "title": "Give the second agent a release baseline",
+        "kind": "work",
+        "topicId": "agent-workflow",
+        "topicLabel": "Agent workflows",
+        "whatIsNew": "The Claude Code release log groups fixes and behavior changes by version.",
+        "whyNow": "The builder is comparing results from two coding agents. A change in one tool can look like a change in the project.",
+        "verdict": "watch",
+        "nextStep": "Compare the installed version with the previous release and flag any change that affects the shared test command.",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "sourceName": "Claude Code releases",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "releases",
+          "testing"
+        ]
+      },
+      {
+        "id": "browser-store",
+        "title": "Test the saved view after a reload",
+        "kind": "work",
+        "topicId": "local-data",
+        "topicLabel": "Local data",
+        "whatIsNew": "The Web Storage reference describes how a page can retain small string values between browser sessions.",
+        "whyNow": "The offline reader already renders its cards. The next acceptance check is whether a saved card stays saved after the tab closes.",
+        "verdict": "try",
+        "nextStep": "Save one card, close the tab and reopen the same file in the same browser profile.",
+        "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage",
+        "sourceName": "MDN Web Docs",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "offline",
+          "browser"
+        ]
+      },
+      {
+        "id": "node-test",
+        "title": "Turn a duplicate import into a regression test",
+        "kind": "work",
+        "topicId": "verification",
+        "topicLabel": "Verification",
+        "whatIsNew": "The built-in Node.js test runner can run assertions against small, local fixtures.",
+        "whyNow": "Duplicate rows previously made it through a handoff. Both agents need one command that reproduces the expected merge.",
+        "verdict": "try",
+        "nextStep": "Write a fixture with two differently tagged links to the same page. Assert that the import keeps one item.",
+        "sourceUrl": "https://nodejs.org/api/test.html",
+        "sourceName": "Node.js documentation",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "node",
+          "fixtures"
+        ]
+      },
+      {
+        "id": "grok-schema",
+        "title": "Define the contract for a ranked edition",
+        "kind": "work",
+        "topicId": "verification",
+        "topicLabel": "Verification",
+        "whatIsNew": "The structured outputs guide describes how to constrain a model response with a JSON schema.",
+        "whyNow": "The reader needs a source, a reason and a next step for every card. Those fields can be agreed on before a ranking service is connected.",
+        "verdict": "watch",
+        "nextStep": "Write a candidate response by hand, remove its nextStep field and check that the validator rejects it.",
+        "sourceUrl": "https://docs.x.ai/developers/model-capabilities/text/structured-outputs",
+        "sourceName": "xAI documentation",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "schema",
+          "curation"
+        ]
+      },
+      {
+        "id": "sqlite-fts",
+        "title": "Try phrase search on a local archive",
+        "kind": "wildcard",
+        "topicId": "discovery",
+        "topicLabel": "Outside the work queue",
+        "whatIsNew": "SQLite FTS5 supports phrase and prefix queries over a full-text index.",
+        "whyNow": "A small reading list works with substring search today. An archive of past editions offers a bounded experiment with richer search.",
+        "verdict": "explore",
+        "nextStep": "Index ten sample headlines and compare a quoted phrase with the same words entered separately.",
+        "sourceUrl": "https://www.sqlite.org/fts5.html",
+        "sourceName": "SQLite documentation",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "search",
+          "sqlite"
+        ]
+      },
+      {
+        "id": "page-visibility",
+        "title": "Pause background work when a tab is hidden",
+        "kind": "wildcard",
+        "topicId": "discovery",
+        "topicLabel": "Outside the work queue",
+        "whatIsNew": "The Page Visibility API exposes an event when a document becomes hidden or visible.",
+        "whyNow": "A future edition reader might refresh while open. A visibility change is a simple way to avoid polling an unread tab.",
+        "verdict": "explore",
+        "nextStep": "Log visibility changes in a scratch page and switch tabs before adding any refresh logic.",
+        "sourceUrl": "https://developer.mozilla.org/en-US/docs/Web/API/Page_Visibility_API",
+        "sourceName": "MDN Web Docs",
+        "publishedDate": "2026-12-01",
+        "tags": [
+          "browser",
+          "events"
+        ]
+      }
+    ]
+  }
+}

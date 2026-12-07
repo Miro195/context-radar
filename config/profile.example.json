@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T09:00:00Z",
+  "mixRatio": {
+    "workPercent": 70,
+    "wildcardPercent": 30
+  },
+  "latestEditionId": "2026-12-01",
+  "lastFootprintSummary": "An independent builder is shipping an offline-first web tool. Two coding agents share the implementation, so the current work centers on reproducible CLI runs, portable data and checks that catch regressions before handoff.",
+  "topics": [
+    {
+      "id": "agent-workflow",
+      "label": "Agent workflows"
+    },
+    {
+      "id": "local-data",
+      "label": "Local data"
+    },
+    {
+      "id": "verification",
+      "label": "Verification"
+    },
+    {
+      "id": "discovery",
+      "label": "Outside the work queue"
+    }
+  ]
+}
